@@ -1,0 +1,10 @@
+ollama
+torch
+matplotlib
+requests
+beautifulsoup4
+lxml
+pdfplumber
+wordcloud
+scikit-learn
+Counter
